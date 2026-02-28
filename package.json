@@ -1,7 +1,7 @@
 {
-  "name": "calculator-unit-tests",
+  "name": "registration-form-tests",
   "version": "1.0.0",
-  "description": "Calculator class with Mocha unit tests",
+  "description": "Registration form validation with unit tests",
   "scripts": {
     "test": "mocha --require ts-node/register 'test/**/*.test.ts' --reporter spec"
   },
